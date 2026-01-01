@@ -1,0 +1,37 @@
+* {
+   box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; 
+} 
+body { 
+  background: #f2f2f2; 
+} 
+.fullscreen {
+   min-height: 100vh; display: flex; align-items: center; justify-content: center; 
+} 
+.card {
+     background: white; padding: 40px; border-radius: 16px; width: 100%; max-width: 600px; text-align: center; box-shadow: 0 0 20px rgba(0,0,0,0.1); 
+}
+button {
+   width: 100%; padding: 20px; margin: 10px 0; font-size: 1.4rem; border: none; border-radius: 12px; background: #2b7cff; color: white; cursor: pointer; 
+}
+button:hover { 
+  background: #1f5fd1; 
+} 
+.clerk-wrapper { 
+  min-height: 100vh; background: linear-gradient(135deg, #1f2933, #111827); color: white; display: flex; justify-content: center; align-items: center; 
+} 
+.clerk-card { 
+  background: #1f2937; padding: 40px; border-radius: 20px; width: 100%; max-width: 600px; text-align: center; box-shadow: 0 0 30px rgba(0, 0, 0, 0.4); 
+} 
+.clerk-title { 
+  font-size: 2rem; margin-bottom: 20px; 
+} 
+.ticket-number { 
+  font-size: 6rem; font-weight: bold; margin: 30px 0; color: #38bdf8; 
+} 
+.ticket-label { 
+  font-size: 1.2rem; opacity: 0.8; 
+} 
+
+.error { 
+  color: #f87171; margin-top: 15px; 
+}
