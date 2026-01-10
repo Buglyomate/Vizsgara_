@@ -7,16 +7,29 @@ function Login({ onLogin }) {
 
   const submit = async (e) => {
     e.preventDefault();
-
-    const res = await api.post("login/", { username, password });
-    setAuthToken(res.data.token);
-    onLogin();
+    try {
+      const res = await api.post("login/", { username, password });
+      setAuthToken(res.data.token);
+      onLogin();
+    } catch (error) {
+      console.error("Hibás felhasználónév vagy jelszó");
+      alert("Hibás felhasználónév vagy jelszó");
+    }
   };
 
   return (
     <form onSubmit={submit}>
-      <input placeholder="Felhasználónév" onChange={e => setUsername(e.target.value)} />
-      <input type="password" placeholder="Jelszó" onChange={e => setPassword(e.target.value)} />
+      <input
+        placeholder="Felhasználónév"
+        value={username}
+        onChange={(e) => setUsername(e.target.value)}
+      />
+      <input
+        type="password"
+        placeholder="Jelszó"
+        value={password}
+        onChange={(e) => setPassword(e.target.value)}
+      />
       <button>Belépés</button>
     </form>
   );

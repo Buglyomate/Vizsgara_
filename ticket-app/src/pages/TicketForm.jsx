@@ -14,6 +14,7 @@ export default function TicketForm() {
     const data = await createTicket(service);
     setTicket(data);
 
+    // 1,5 másodperc után eltüntetjük a ticketet
     setTimeout(() => {
       setTicket(null);
     }, 1500);
@@ -22,7 +23,6 @@ export default function TicketForm() {
   return (
     <div className="fullscreen">
       <div className="card">
-
         {ticket ? (
           <>
             <h2>Az Ön sorszáma</h2>
@@ -33,14 +33,13 @@ export default function TicketForm() {
         ) : (
           <>
             <h1>Válasszon ügytípust</h1>
-            {services.map(s => (
+            {services.map((s) => (
               <button key={s.code} onClick={() => handleClick(s.code)}>
                 {s.name}
               </button>
             ))}
           </>
         )}
-
       </div>
     </div>
   );

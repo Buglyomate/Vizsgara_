@@ -3,8 +3,7 @@ from .models import Ticket
 
 class TicketSerializer(serializers.ModelSerializer):
     service_display = serializers.CharField(
-        source="get_service_display",
-        read_only=True
+        source="get_service_display", read_only=True
     )
 
     class Meta:

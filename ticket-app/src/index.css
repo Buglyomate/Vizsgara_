@@ -41,7 +41,7 @@ button:hover {
 }
 
 .table-wrapper table {
-  width: 100%;  min-width: 600px; border-collapse: collapse;
+  width: 100%;  min-width: 500px; border-collapse: collapse;
 }
 
 .table-wrapper th,
@@ -71,3 +71,6 @@ button:hover {
     padding: 2px 4px;    font-size: 0.7rem;
   }
 }
+
+
+

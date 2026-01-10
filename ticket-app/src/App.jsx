@@ -3,7 +3,7 @@ import TicketForm from "./pages/TicketForm";
 import ClerkSelect from "./pages/ClerkSelect";
 import ClerkPanel from "./pages/ClerkPanel";
 import { useState } from "react";
-import Login from "./Login";
+import Login from "./login";
 import TicketList from "./TicketList";
 import { setAuthToken } from "./api";
 
@@ -18,7 +18,6 @@ function App() {
     return <Login onLogin={() => setLoggedIn(true)} />;
   }
 
-  // Ha be van jelentkezve, jöhet a routing
   return (
     <BrowserRouter>
       <Routes>

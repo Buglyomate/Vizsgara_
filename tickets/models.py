@@ -7,18 +7,14 @@ class Ticket(models.Model):
         ('B', 'Panaszkezelés'),
         ('C', 'Tájékoztatás')
     ]
-
     STATUS_CHOICES = [
-        ("waiting", "Várakozik"),      
-        ("in_progress", "Ügyintézés"), 
-        ("done", "Kész")               
+        ("waiting", "Várakozik"),
+        ("in_progress", "Ügyintézés"),
+        ("done", "Kész")
     ]
 
     user = models.ForeignKey(
-        User,
-        on_delete=models.SET_NULL,
-        null=True,
-        blank=True
+        User, on_delete=models.SET_NULL, null=True, blank=True
     )
     service = models.CharField(max_length=1, choices=SERVICE_CHOICES)
     number = models.IntegerField()

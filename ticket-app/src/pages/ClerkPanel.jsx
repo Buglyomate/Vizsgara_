@@ -15,6 +15,7 @@ export default function ClerkPanel() {
   const [tickets, setTickets] = useState([]);
   const [error, setError] = useState("");
 
+  // 🔁 Ellenőrzés, ha van új ügyfél
   useEffect(() => {
     if (!selectedService || hasWaiting) return;
 
@@ -28,6 +29,7 @@ export default function ClerkPanel() {
     return () => clearInterval(interval);
   }, [selectedService, hasWaiting]);
 
+  // 🔁 Összes jegy betöltése
   const loadTickets = async () => {
     try {
       const data = await getTickets();
@@ -98,14 +100,16 @@ export default function ClerkPanel() {
           </>
         )}
 
-        {!ticket && hasWaiting && <p className="info">🟢 Új ügyfél érkezett</p>}
-
-        {error && <p className="error">{error}</p>}
+        {hasWaiting ? (
+  !ticket && <p className="info">🟢 Új ügyfél érkezett</p>
+) : (
+  error && <p className="error">{error}</p>
+)}
 
         <button onClick={handleNext}>Következő ügyfél</button>
 
         <br /><br />
-      
+        
         <button onClick={() => setSelectedService(null)}>Vissza az ügytípus választáshoz</button>
 
         <div className="table-wrapper">
