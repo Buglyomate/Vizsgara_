@@ -4,16 +4,13 @@ const api = axios.create({
   baseURL: "http://127.0.0.1:8000/api/",
 });
 
-// Login
 export const login = (username, password) =>
   api.post("login/", { username, password }).then((r) => r.data);
 
-// Token beállítása
 export const setAuthToken = (token) => {
   api.defaults.headers.common["Authorization"] = `Token ${token}`;
 };
 
-// Ticket műveletek
 export const createTicket = (service) =>
   api.post("tickets/create/", { service }).then((r) => r.data);
 
@@ -34,7 +31,5 @@ export const updateTicket = (id, status) =>
 
 export const updateTicketStatus = (id, status) =>
   api.post(`tickets/${id}/status/`, { status }).then(r => r.data);
-
-
 
 export default api;

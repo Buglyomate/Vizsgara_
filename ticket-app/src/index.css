@@ -72,5 +72,24 @@ button:hover {
   }
 }
 
+.display-wrapper {
+  background: black;
+  color: lime;
+  min-height: 100vh;
+  text-align: center;
+  padding: 40px;
+}
 
+.display-section {
+  margin-top: 40px;
+}
+
+.display-ticket {
+  font-size: 80px;
+  font-weight: bold;
+}
+
+.display-waiting {
+  font-size: 32px;
+}
 

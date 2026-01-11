@@ -14,7 +14,6 @@ export default function TicketForm() {
     const data = await createTicket(service);
     setTicket(data);
 
-    // 1,5 másodperc után eltüntetjük a ticketet
     setTimeout(() => {
       setTicket(null);
     }, 1500);

@@ -26,8 +26,7 @@ urlpatterns = [
     path('tickets/<int:pk>/delete/', TicketDeleteView.as_view(), name='ticket-delete'),
     path("tickets/<int:ticket_id>/update/", TicketUpdateView.as_view()),
     path('tickets/<int:pk>/update/', TicketUpdateStatusView.as_view()),
-    # urls.py
-path('tickets/<int:ticket_id>/status/', UpdateTicketStatusView.as_view(), name='ticket-update-status'),
+    path('tickets/<int:ticket_id>/status/', UpdateTicketStatusView.as_view(), name='ticket-update-status'),
 
 
 ]

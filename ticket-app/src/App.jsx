@@ -6,8 +6,8 @@ import { useState } from "react";
 import Login from "./login";
 import TicketList from "./TicketList";
 import { setAuthToken } from "./api";
+import Display from "./pages/Display";
 
-// Token beállítása
 const token = "de0719ff7eacd9e59940e669deb6ba737beb0c89";
 setAuthToken(token);
 
@@ -25,9 +25,17 @@ function App() {
         <Route path="/clerk" element={<ClerkSelect />} />
         <Route path="/clerk/:service" element={<ClerkPanel />} />
         <Route path="/tickets" element={<TicketList />} />
+
+        <Route path="/clerk" element={<ClerkPanel />} />
+        <Route path="/display" element={<Display />} />
       </Routes>
     </BrowserRouter>
   );
 }
+
+
+
+
+
 
 export default App;

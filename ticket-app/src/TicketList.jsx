@@ -4,7 +4,6 @@ import api from "./api";
 function TicketList() {
   const [tickets, setTickets] = useState([]);
 
-  // Jegyek betöltése
   const load = async () => {
     try {
       const res = await api.get("tickets/");
@@ -14,7 +13,6 @@ function TicketList() {
     }
   };
 
-  // Jegy törlése
   const del = async (id) => {
     try {
       await api.delete(`tickets/${id}/`);

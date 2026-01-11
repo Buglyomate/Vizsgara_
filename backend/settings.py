@@ -1,14 +1,11 @@
 from pathlib import Path
 
-# Alap könyvtár
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-# Biztonsági beállítások
 SECRET_KEY = 'django-insecure-%t644q(m=^)sas^5xbh#v=%6bm_4tve=&3yns_+e&16c4efw*2'
 DEBUG = True
 ALLOWED_HOSTS = []
 
-# Telepített alkalmazások
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
@@ -22,7 +19,6 @@ INSTALLED_APPS = [
     'rest_framework.authtoken',
 ]
 
-# Middleware beállítások
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
@@ -34,10 +30,8 @@ MIDDLEWARE = [
     'corsheaders.middleware.CorsMiddleware',
 ]
 
-# URL konfiguráció
 ROOT_URLCONF = 'backend.urls'
 
-# Template beállítások
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
@@ -53,10 +47,8 @@ TEMPLATES = [
     },
 ]
 
-# WSGI alkalmazás
 WSGI_APPLICATION = 'backend.wsgi.application'
 
-# Adatbázis
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
@@ -64,7 +56,6 @@ DATABASES = {
     }
 }
 
-# Jelszó validátorok
 AUTH_PASSWORD_VALIDATORS = [
     {
         'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator',
@@ -80,7 +71,6 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
-# REST Framework beállítások
 REST_FRAMEWORK = {
     'DEFAULT_AUTHENTICATION_CLASSES': [
         'rest_framework.authentication.TokenAuthentication',
@@ -90,14 +80,11 @@ REST_FRAMEWORK = {
     ],
 }
 
-# Nemzetközi beállítások
 LANGUAGE_CODE = 'en-us'
 TIME_ZONE = 'UTC'
 USE_I18N = True
 USE_TZ = True
 
-# Statikus fájlok
 STATIC_URL = 'static/'
 
-# CORS beállítások
 CORS_ALLOW_ALL_ORIGINS = True
